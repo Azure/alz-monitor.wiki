@@ -1,9 +1,16 @@
 # ALZ Monitor Alert Approach
 
+The overall approach for enabling alerts in ALZ is to use Azure Policy to deploy relevant alerts as resources are created, configure action group(s), and then use Alert Processing Rules to activate alerts and connect them to the Action Group.
+
 There are two general approaches to enabling alerting in ALZ:
 
-**Centralized**
+- Centralized
+- Decentralized
 
-**Decentralized**
+Metric alerts are deployed with resources (same resource group), a single Alert Action Group in the management landing zone, and Alert Processing Rules enabling core filters and connecting alerts to the Action Group.
 
 ## Centralized
+
+Metric alerts are deployed with resources (same resource group), a single Alert Action Group in the management landing zone, and Alert Processing Rules enabling core filters and connecting alerts to the Action Group.
+
+## Decentralized
