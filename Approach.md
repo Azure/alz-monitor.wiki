@@ -9,8 +9,8 @@ There are two general approaches to enabling alerting in ALZ:
 
 ## Centralized
 
-Metric alerts are deployed with resources (same resource group), platform alerts like Service Health / Activity are created in a dedicated resource group, a single Alert Action Group in the management landing zone, and Alert Processing Rules enabling core filters and connecting alerts to the Action Group.
+Metric alerts are deployed with resources (same resource group). Platform alerts like Service Health / Activity are created in a dedicated resource group typically in the Management platform landing zone. A single Alert Action Group in the management landing zone, and Alert Processing Rules enabling filters and connecting alerts to the Action Group.
 
 ## Decentralized
 
-Metric alerts are deployed with resources (same resource group), platform alerts like Service Health / Activity are created in a dedicated resource group, a single Alert Action Group in the management landing zone, and Alert Processing Rules enabling core filters and connecting alerts to the Action Group.
+Metric alerts are deployed with resources (in the same resource group). Platform alerts like Service Health / Activity are created in a dedicated resource group. a single Alert Action Group in the management landing zone, and Alert Processing Rules enabling filters and connecting alerts to the Action Group.
