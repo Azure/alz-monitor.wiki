@@ -66,9 +66,7 @@ The other monitoring intitiatives are each assigned at specific platform landing
 
 <img src="../raw/main/media/amba-policy-initiative-flow.png" width="100%" alt="Azure Monitor Baseline Alerts policy initiative flows">
 
-Click [here](https://raw.githubusercontent.com/Azure/alz-monitor/main/media/amba-policy-initiative-flow.png)
-
-Click [here](../../media/AMBA-Diagramsv2.vsdx) if you'd like to use this Visio diagram.
+Click [here](../raw/main/media/AMBA-Diagramsv2.vsdx) if you'd like to use this Visio diagram.
 
 If you have this management group hierarchy, you can skip forward to your preferred deployment method:
 * [Deploy with GitHub Actions](./Deploy-with-GitHub-Actions)
